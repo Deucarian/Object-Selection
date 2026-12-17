@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.object-selection",
   "version": "1.1.0",
-  "displayName": "Deucarian Object Selection",
+  "displayName": "KernKit Object Selection",
   "description": "A standalone Unity package for keyed world and object selection, selection tracking, hover tracking, raycast input adapters, and highlight hooks.",
   "unity": "2021.3",
   "author": {

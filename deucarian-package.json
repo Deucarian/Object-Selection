@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.object-selection",
-  "displayName": "Deucarian Object Selection",
+  "displayName": "KernKit Object Selection",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [
     "world-selection"
